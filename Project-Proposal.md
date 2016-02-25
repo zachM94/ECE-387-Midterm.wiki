@@ -1,0 +1,3 @@
+For the midterm project I will be interfacing an SD card reader with an Arduino microcontroller. A secure digital, or SD card is a small and portable flash memory device that is capable of holding large amounts of data. Due to this, SD cards are used with many portable devices, such as smartphones. When working on embedded systems projects that require data storage, an SD card would be very beneficial.
+
+For my midterm project I am going to use the SD card reader, as well as the Arduino mega microcontroller to write and save data to a text file. 
