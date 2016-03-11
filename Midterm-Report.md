@@ -1,3 +1,5 @@
+--Zachary McQuigg
+
 With many portable devices comes the need for removable data storage. This is where SD cards come in handy. These small memory devices are capable of holding multiple gigabytes of data. Due to this, they are used in devices such as smart phones, cameras, ebooks, and more. When working with embedded systems SD cards can be used for data logging, storing video data, graphics data, and so on. 
 
 # **WHAT I DID**
